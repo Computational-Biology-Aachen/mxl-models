@@ -13,7 +13,7 @@ Usually, these here will be created by codegen from [MxlBricks](https://github.c
 
 ## Installation
 
-You can install mxlpy using pip: `pip install mxlmodels`.
+You can install MxlModels using pip: `pip install mxlmodels`.
 
 Done. Simple as that.
 

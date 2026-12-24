@@ -35,7 +35,7 @@ classifiers = [
   "Operating System :: POSIX",
   "Operating System :: Unix",
   "Programming Language :: Python :: 3",
-  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.13",
   "Topic :: Scientific/Engineering",
   "Topic :: Software Development",
 ]
@@ -43,8 +43,8 @@ dependencies = [
     "mxlpy>=0.64.0",
     "nbdime>=4.0.4",
 ]
-description = "MxlModels is a Python package of reference mechanistic models."
-keywords = ["metabolic", "modelling", "ode"]
+description = "Published kinetic ODE models of photosynthesis and metabolism, ready to simulate and fit with MxlPy"
+keywords = ["ode", "kinetic-modeling", "systems-biology", "photosynthesis", "metabolic-modeling", "mxlpy"]
 license = "MIT"
 maintainers = [
   { email = "marvin.vanaalst@gmail.com", name = "Marvin van Aalst" },
@@ -53,6 +53,11 @@ name = "mxlmodels"
 readme = "README.md"
 requires-python = ">=3.13"
 version = "1.4.0"
+
+[project.urls]
+Documentation = "https://cpbl.rwth-aachen.de/mxl-models/latest/"
+Repository = "https://github.com/Computational-Biology-Aachen/mxl-models"
+Issues = "https://github.com/Computational-Biology-Aachen/mxl-models/issues"
 
 [tool.hatchling]
 from    = "src"
